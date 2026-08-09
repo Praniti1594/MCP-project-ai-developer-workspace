@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Mini DevPilot</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Mini DevPilot</h1>
+
+    <div class="toolbar">
+
+        <button id="files">📁 Files</button>
+
+        <button id="git">🌿 Git Status</button>
+
+        <button id="commits">📝 Commits</button>
+
+        <button id="summary">📄 Summary</button>
+
+    </div>
+
+    <div class="section">
+
+        <h3>Search Files</h3>
+
+        <input
+            id="searchKeyword"
+            placeholder="Search keyword">
+
+        <button onclick="searchFiles()">
+            Search
+        </button>
+
+    </div>
+
+    <div class="section">
+
+        <h3>Read File</h3>
+
+        <input
+            id="filename"
+            placeholder="README.md">
+
+        <button onclick="readProjectFile()">
+            Read
+        </button>
+
+    </div>
+
+    <div class="section">
+
+        <h3>🤖 AI Assistant</h3>
+
+        <textarea
+            id="prompt"
+            rows="8"
+            placeholder="Examples:
+
+Create a Python login API using JWT.
+
+Create a React dashboard.
+
+Update auth.py to use bcrypt password hashing.
+"></textarea>
+
+
+
+        <button id="ask-ai">
+            Ask AI
+        </button>
+
+    </div>
+
+    <hr>
+
+    <div id="output">
+
+        Select an operation above to view results.
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

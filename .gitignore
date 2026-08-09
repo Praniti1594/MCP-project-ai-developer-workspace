@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+test_config.py
+test_file_operations.py
+test_filesystem.py
+test_git.py
+test_groq.py
+test_server.py
+test_tools.py
+sample_workspace/
