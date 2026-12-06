@@ -1,6 +1,6 @@
 # AI Developer Workspace — MCP Project
 
-Demo Link: [MCP developer workspace]([https://example.com](https://drive.google.com/file/d/1_gagvUEtUSBviOVUMupytEeVFP53zhih/view?usp=sharing))
+Demo Link: [MCP developer workspace](https://drive.google.com/file/d/1_gagvUEtUSBviOVUMupytEeVFP53zhih/view?usp=sharing)
 
 
 An AI-powered developer workspace built using the **Model Context Protocol (MCP)**. The project allows developers to inspect and modify a local software project through a web interface and an AI coding agent.
